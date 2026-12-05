@@ -11,7 +11,7 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @EnableConfigurationProperties(JwtProperties.class)
 public class AuthServiceApplication {
 
-	public static void main(String[] args) {
+	public static void main(String[] args)   {
 		SpringApplication.run(AuthServiceApplication.class, args);
 	}
 

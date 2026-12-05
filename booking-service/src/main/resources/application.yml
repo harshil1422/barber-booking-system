@@ -83,6 +83,10 @@ management:
     tags:
       application: ${spring.application.name}
 
+    distribution:
+      percentiles-histogram:
+        http.server.requests: true
+
 newlook:
   booking:
     # Idempotency key TTL in Redis (24 hours)
@@ -130,7 +134,7 @@ spring:
       on-profile: development
 
   jpa:
-    show-sql: true
+    show-sql: false
 
 outbox:
   fallback-scheduler:

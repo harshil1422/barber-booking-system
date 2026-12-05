@@ -27,7 +27,7 @@ public class BookingController {
         this.responseMapper = responseMapper;
     }
 
-    @PostMapping
+   /* @PostMapping
     public ResponseEntity<CreateBookingResponse> createBooking(
 
             @RequestHeader("X-User-Id")
@@ -61,5 +61,20 @@ public class BookingController {
         return ResponseEntity
                 .status(HttpStatus.CREATED)
                 .body(response);
+    }*/
+
+    @PostMapping
+    public ResponseEntity<String> createBooking(
+
+            @RequestHeader("X-User-Id")
+            UUID userId,
+
+            @RequestHeader(value = "X-Correlation-Id", required = false)
+            String correlationId,
+
+            @Valid @RequestBody
+            CreateBookingRequest request
+    ) {
+        return new ResponseEntity<>(HttpStatus.CREATED);
     }
 }

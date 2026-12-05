@@ -106,7 +106,7 @@
            class="nl-nav-item"
            [attr.aria-label]="item.label">
           <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
-          <span matListItemTitle>{{ item.label }}</span>
+          <span matListItemTitle class="nl-nav-lable" >{{ item.label }}</span>
           @if (item.badge) {
             <span class="nl-nav-badge">{{ item.badge }}</span>
           }
@@ -122,7 +122,7 @@
            routerLinkActive="active"
            class="nl-nav-item">
           <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
-          <span matListItemTitle>{{ item.label }}</span>
+          <span matListItemTitle class="nl-nav-lable" >{{ item.label }}</span>
           @if (item.badge) {
             <span class="nl-nav-badge">{{ item.badge }}</span>
           }
@@ -135,7 +135,7 @@
       @for (item of accountNavItems; track item.route) {
         <a mat-list-item [routerLink]="item.route" class="nl-nav-item">
           <mat-icon matListItemIcon>{{ item.icon }}</mat-icon>
-          <span matListItemTitle>{{ item.label }}</span>
+          <span matListItemTitle class="nl-nav-lable" >{{ item.label }}</span>
         </a>
       }
 
